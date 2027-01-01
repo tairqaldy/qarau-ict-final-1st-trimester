@@ -26,6 +26,30 @@ Group project for ICT1103 (Information and Communication Technologies) at QAIRU,
 
 **Status, 13 November 2026:** both models are trained and served. Roads: nine YOLO runs (E0–E8), champion E1 chosen on validation, 176 of 236 test potholes found at confidence 0.40 ([operating point](ml/results/operating_point.json)). Restrooms: CLIP runs R0–R7 against the IOAI 2025 baseline. The web app runs both modules on Mock, Local (this laptop) or Cloud (Hugging Face Space); open tasks are in [docs/TASKS.md](docs/TASKS.md).
 
+## Results: pothole detection
+
+Nine YOLO runs on 665 photos (465 train / 100 validation / 100 test, seed 42). E1 was chosen on validation only.
+
+| E1 on the test set | Value |
+|---|---|
+| mAP50 | 0.816 |
+| mAP50-95 | 0.548 |
+| Precision at confidence 0.40 | 0.854 (176 of 206 detections) |
+| Recall at confidence 0.40 | 0.746 (176 of 236 potholes) |
+
+Precision and recall use IoU 0.5 and come from [operating_point.json](ml/results/operating_point.json); mAP comes from [experiments.csv](ml/results/experiments.csv).
+
+![Precision-recall curve of E1](ml/results/fig_champion_pr_curve.png)
+
+**Limits:** box area is not physical size, and the photos are not from Kazakhstan.
+
+### Who did what on the pothole model
+
+- **Amina ([@omodotori](https://github.com/omodotori)):** checked 665 images for duplicates and annotation validity, reviewed 100 image/annotation pairs, prepared the YOLO export and split, clustered box areas into size bands, finalized the E8 combination policy, and added regression tests that exclude smoke runs.
+- **Tair ([@tairqaldy](https://github.com/tairqaldy)):** ran E0-E8 and produced the plots.
+
+Full list: [contribution log](docs/CONTRIBUTION-LOG.md).
+
 ## Start here
 
 1. Read [docs/PLAN.md](docs/PLAN.md): what is graded, who owns what, the timeline.

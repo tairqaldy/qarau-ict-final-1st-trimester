@@ -10,6 +10,14 @@ Fill this in by the code freeze (Wed 23:00). Three to six bullets: what I built 
 
 ## Entries
 
+### 2027-01-01 · Pothole results in the README
+- **Status:** done, waiting for review.
+- **What I did:** added a pothole results section to the README: E1 test metrics, the precision-recall curve, the limits and who did what.
+- **Result:** the "Results: pothole detection" section in [README.md](../../README.md#results-pothole-detection).
+- **Decisions and why:** precision and recall come from `ml/results/operating_point.json` (IoU 0.5), the numbers used in the deck, not from the Ultralytics pass in `experiments.csv`.
+- **AI use:** Claude Code drafted the text; see `docs/AI-USAGE-LOG.md`.
+- **Open questions / next:** add two or three test photos with E1 boxes, including a missed pothole.
+
 ### 2026-11-12 · R-47 (#256) · Windows Roads validation and API recovery
 
 - **Status:** in progress; my scoped run is recorded, but the shared five-device matrix and full checklist remain incomplete.
