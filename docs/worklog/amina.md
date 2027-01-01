@@ -12,7 +12,7 @@ Fill this in by the code freeze (Wed 23:00). Three to six bullets: what I built 
 
 ### 2027-01-01 · Pothole results in the README
 - **Status:** done, waiting for review.
-- **What I did:** added a pothole results section to the README: E1 test metrics, the precision-recall curve, the limits and who did what.
+- **What I did:** added a pothole results section to the README: E1 test metrics, the precision-recall curve, the limits and my part of the work.
 - **Result:** the "Results: pothole detection" section in [README.md](../../README.md#results-pothole-detection).
 - **Decisions and why:** precision and recall come from `ml/results/operating_point.json` (IoU 0.5), the numbers used in the deck, not from the Ultralytics pass in `experiments.csv`.
 - **AI use:** Claude Code drafted the text; see `docs/AI-USAGE-LOG.md`.

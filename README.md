@@ -43,12 +43,10 @@ Precision and recall use IoU 0.5 and come from [operating_point.json](ml/results
 
 **Limits:** box area is not physical size, and the photos are not from Kazakhstan.
 
-### Who did what on the pothole model
+### Amina's part: pothole data and evaluation rules
 
-- **Amina ([@omodotori](https://github.com/omodotori)):** checked 665 images for duplicates and annotation validity, reviewed 100 image/annotation pairs, prepared the YOLO export and split, clustered box areas into size bands, finalized the E8 combination policy, and added regression tests that exclude smoke runs.
-- **Tair ([@tairqaldy](https://github.com/tairqaldy)):** ran E0-E8 and produced the plots.
-
-Full list: [contribution log](docs/CONTRIBUTION-LOG.md).
+[@omodotori](https://github.com/omodotori) checked 665 images for duplicates and annotation validity, reviewed 100 image/annotation pairs, prepared the YOLO export and split, clustered box areas into size bands, finalized the E8 combination policy, and added regression tests that exclude smoke runs.
+Everyone's work: [contribution log](docs/CONTRIBUTION-LOG.md).
 
 ## Start here
 

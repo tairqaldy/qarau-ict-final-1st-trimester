@@ -40,7 +40,7 @@ What we take from it. Fluent output can contain false facts (Lec7 p64: "Verify i
 ### 1 January 2027, Amina (README pothole results, AI-assisted; personal review pending)
 
 - **Tool and version:** Claude Code, Claude Opus 5.6.
-- **Purpose:** show the pothole model's results and each person's contribution in the README.
+- **Purpose:** show the pothole model's results and my contribution in the README.
 - **Key prompt(s), with a link to the transcript:** add model metrics, detection examples and my personal contribution to the Qarau README (paraphrased from Russian); no transcript is linked.
 - **What it produced or changed:** the "Results: pothole detection" section in `README.md`, this entry and the entry in `docs/worklog/amina.md`.
 - **How I verified it, and who verified it:** Claude Code compared the metrics with `ml/results/experiments.csv` and `ml/results/operating_point.json`, and the contributions with `docs/CONTRIBUTION-LOG.md`.
